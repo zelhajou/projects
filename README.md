@@ -22,7 +22,7 @@
 
 ## Public Repositories (Newest First)
 
-Last updated: December 31, 2026
+Last updated: January 01, 2027
 
 | Repository | Description | Created | Last Updated | Stars |
 |------------|-------------|---------|-------------|-------|
@@ -89,8 +89,8 @@ Last updated: December 31, 2026
 ### Repository Timeline
 - 📅 **First repository:** [ft_core_libft](https://github.com/zelhajou/ft_core_libft) created on 2022-10-17
 - 🆕 **Most recent repository:** [ext_domain-tab-grouper](https://github.com/zelhajou/ext_domain-tab-grouper) created on 2026-05-15
-- 🎂 **GitHub account age:** Approximately 8 years (created on 2018-06-05)
-- 📊 **Average creation rate:** 2.3
+- 🎂 **GitHub account age:** Approximately 9 years (created on 2018-06-05)
+- 📊 **Average creation rate:** 2.1
 
 ### Contribution Activity
 
@@ -182,4 +182,4 @@ Language composition across all repositories:
 </div>
 
 
-<div align="center"><small>Last updated: December 31, 2026</small></div>
+<div align="center"><small>Last updated: January 01, 2027</small></div>
